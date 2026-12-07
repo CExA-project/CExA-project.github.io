@@ -2,7 +2,7 @@
 title: "December tea-time: Porting NICAM from Fortran to C++/Kokkos with AI Coding Agents: Practice and Experience"
 subtitle: "December 16th 2026: Kokkos tea-time"
 summary: 'On December 16th, Xuanzhengbo Ren from the university of Tokyo will give a talk entitled "Porting NICAM from Fortran to C++/Kokkos with AI Coding Agents: Practice and Experience"'
-date: 2026-12-16
+date: 2026-12-7
 links:
 #  cta_new_tab: true
 - icon_pack: fa
